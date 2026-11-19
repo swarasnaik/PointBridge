@@ -1,0 +1,24 @@
+# Secrets: .env
+.env.*
+!.env.example
+
+.redemption-test-wallet
+.shop-api-key
+
+node_modules/
+
+*.log
+.env
+.env.*
+!.env.example
+
+.redemption-test-wallet
+.shop-api-key
+
+node_modules/
+
+*.log
+.DS_Store
+dist/
+coverage/
+
